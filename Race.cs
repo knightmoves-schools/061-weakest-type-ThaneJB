@@ -10,11 +10,8 @@ public class Race{
         StartEngine(boat);
     }
 
-    public void StartEngine(Car car){
-        car.Start();
+    public void StartEngine(Vehicle vehicle){
+        vehicle.Start();
     }
 
-    public void StartEngine(Boat boat){
-        boat.Start();
-    }
 }
